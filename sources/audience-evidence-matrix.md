@@ -12,9 +12,9 @@ LEGACY RESEARCH NOTE — NOT REVERIFIED IN v21.0 (17 October 2026). Earlier CLOS
 
 | Claim | Scholar / court | Funder | Classroom | Family reunion |
 |-------|-----------------|--------|-----------|----------------|
-| Spencer Horner murdered **2 Aug 1864** | ✅ Tombstone + CMSR + pension | ✅ | ✅ | ✅ |
-| William Riley Horner died **10 Aug 1864** from wounds | ✅ Tombstone + CMSR WC75885 | ✅ | ✅ | ✅ |
-| Attack at homestead / potato patch | ✅ Sturges WC75885 p.3 + 1942 transcript | ✅ Label 1942 as oral | ✅ Distinguish oral vs pension | ✅ |
+| Spencer Horner murdered **2 Aug 1864** | ⚠️ Working date only, source not located (29 Nov 2026 correction) | ⚠️ | ⚠️ | ⚠️ |
+| William Riley Horner died **10 Aug 1864** from wounds | ✅ Tombstone + roster + pension WC73803 (was WC75885, wrong) | ✅ | ✅ | ✅ |
+| Attack at homestead / potato patch | ✅ Sturges WC73803 summary p.3 + 1942 transcript | ✅ Label 1942 as oral | ✅ Distinguish oral vs pension | ✅ |
 | William nursed in cave refuge | ✅ Sturges + 1942 | ✅ | ✅ | ✅ |
 | Identity of sheriff on 2 Aug 1864; investigation status | ⚠️ 1889 county roster lists W. L. Cravens for 1864; precise changeover date and surviving investigative records unresolved | ⚠️ Explain uncertainty | ⚠️ Compare office roster with county minutes | ⚠️ Do not assign blame without records |
 | Hill's 1866 amnesty claims vs CMSR | ✅ Document both readings | ✅ | ✅ Teach contradiction | ⚠️ |
@@ -27,7 +27,7 @@ LEGACY RESEARCH NOTE — NOT REVERIFIED IN v21.0 (17 October 2026). Earlier CLOS
 |-------|-----------------|--------|-----------|----------------|
 | Patent 19B — 160 acres, T12N R24W, 1857 | ✅ Primary patent imaged | ✅ | ✅ | ✅ |
 | Choctaw scrip chain (Canne Chubbee → Co-cha-tubbee → Spencer) | ✅ Patent text; ⚠️ upstream RG 75 open | ✅ Note OQ-24 open | ✅ As documented + open questions | ✅ |
-| 1860 census $200 real / $1,000 personal (Spencer household) | ✅ Imaged v20.5 | ✅ | ✅ | ✅ |
+| 1860 census $1,500 real / $1,500 personal (Spencer household) | ✅ Imaged S01 (v21.3); the $200/$1,000 figures were a different line / withdrawn | ✅ | ✅ | ✅ |
 | Permelia sold farm for horse and wagon | ❌ Oral only until OQ-20 | ⚠️ Label oral; estate search pending | ⚠️ "Family tradition says…" | ✅ With oral tier label |
 | G. Homers field 1844 (pre-patent occupation) | ✅ GLO field notes OQ-22 | ✅ Not title proof | ✅ | ✅ |
 
@@ -65,7 +65,7 @@ LEGACY RESEARCH NOTE — NOT REVERIFIED IN v21.0 (17 October 2026). Earlier CLOS
 | Claim | Funder | Notes |
 |-------|--------|-------|
 | "First documented reconstruction" of this double murder | ⚠️ | Defensible for Floyd Township scope; avoid absolute "first" without literature review |
-| GPS-verified sites | ✅ | Field work June 2026 |
+| GPS-verified sites | ❌ Withdrawn — location mapping withdrawn in v21.3; reported locations only | Do not claim until reconciled |
 | Open-access archive with source tiers | ✅ | Live site + dossier PDF |
 | Fiscal sponsor secured | ❌ **Not yet** — Phase 1 open | Do not claim until signed |
 | Full 1942 transcript archived | ❌ Excerpts only | Custody action required |

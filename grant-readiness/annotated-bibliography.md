@@ -22,7 +22,7 @@ Extracted without alteration from page 1 of the owner-supplied Google Doc export
 
 Existing repository image; original BLM/GLO accession and download provenance need completion.
 
-**Use:** Spencer Horner as assignee of Co-cha-tubbee, representative of Canne Chubbee, deceased; Choctaw Certificate No. 19B; total 160 acres in sections 19 and 22, T12N R24W. First tract reads SE 1/4 NE 1/4 of section 19.
+**Use:** Spencer Horner as assignee of Co-cha-tubbee, representative of Canne Chubbee, deceased; Choctaw Certificate No. 19B; total 160 acres in sections 19 and 22, T12N R24W. First tract reads SE 1/4 NE 1/4 of section 19. CONFLICT UNRESOLVED (29 November 2026): the reader homepage gives sections 19, 20, and 22. The patent image must be re-read before either list is treated as settled.
 
 **Limits:** The patent does not prove Horner’s Indigenous ancestry, the deceased person’s age, the transfer price, or a modern home-site location. First tract corrected from NE 1/4 SE 1/4. The crowded third tract is disputed by a later reader and awaits independent catalog/image comparison; it is not assessed in the lesson. Certificate No. 19B is visible; a catalog accession/patent number is not independently verified.
 
@@ -90,11 +90,11 @@ Arkansas Commissioner of State Lands, Book 913A, bundle BD0164. Retain viewer se
 
 [Published item](../sources/reviewed/research-register.md)
 
-Earlier archive summaries cite William Riley’s Union service/death report, WC75885, John Turner’s rejected application 1,143,763, and Confederate CMSR research. Complete originals not reverified in this release.
+Earlier archive summaries cite William Riley’s Union service/death report, WC73803 (the register previously gave the wrong number WC75885), John Turner’s rejected application 1,143,763, and Confederate CMSR research. WC73803 was retrieved and read in full, 29 November 2026 — see S09 in the source catalog. John Turner’s file remains unretrieved.
 
 **Use:** Identifies records to retrieve and compare; no new authentication of their quoted contents.
 
-**Limits:** WC75885 concerns William Riley’s widow; it is not John Turner’s rejected application. Sturges authorship/date/context/independence remain open. AWOL status does not locate Hiram Boen or implicate him in killings.
+**Limits:** WC73803 concerns William Riley’s widow; it is not John Turner’s rejected application. Sturges authorship/date/context/independence remain open. AWOL status does not locate Hiram Boen or implicate him in killings. WC73803 states William was in the line of duty (scout under Lieut. Middleton) and records the AWOL/deserted roll entries; it also conflicts internally on the death date (Aug 10 vs. on/about Aug 15 vs. shot Aug 10, died nine days later) — see S09.
 
 **Rights:** Request repository copies and record-level citations before facsimile publication.
 
