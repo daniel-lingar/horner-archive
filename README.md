@@ -1,4 +1,4 @@
-# Current release: v21.2 (17 October 2026)
+# Current release: v21.3 (19 October 2026)
 
 [Read the archive](https://daniel-lingar.github.io/horner-archive/) · [Reader PDF](https://daniel-lingar.github.io/horner-archive/dossier.pdf) · [Correction register](corrections/v21-claim-reconciliation.md)
 
