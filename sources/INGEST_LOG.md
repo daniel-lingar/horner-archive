@@ -18,9 +18,9 @@ LEGACY RESEARCH NOTE — NOT REVERIFIED IN v21.0 (17 October 2026). Earlier CLOS
 | 2026-06-16 | OQ-PPAN-001 parcel matrix | AGISO CAMA / Daniel Lingar | `sources/ppan-001/completed-matrix.md`, `agiso-matrix-2026-06-16.json` | Primary | OQ-PPAN-001, §04b | Patent 19B + site feature PPANs |
 | 2026-06-17 | OQ-PPAN-001 gate corridor | AGISO CAMA corridor scan | `sources/ppan-001/gate-corridor-2026-06-17.json`, `scripts/scan_access_corridor.py` | Primary | OQ-PPAN-001, §04b | **Primary gate confirmed** `001-03571-000` @ 35.66075, -93.48564 |
 | 2026-06-17 | PPAN interactive map | Daniel Lingar | `ppan-map.html`, `js/horner-site-map.js`, `js/horner-site-map-data.js` | — | OQ-PPAN-001, §04 | Satellite + PPAN popups + access corridors |
-| — | NARA pension WC75885 transcript | Prior research | Cited in §16; originals pending | Primary | William R. Horner | Full file retrieval funded deliverable |
+| 2026-11-29 | NARA pension WC73803 transcript (full 59-page file) | Fold3 file 270865703; NARA RG 15, Catalog ID 300020 | Transcription held by researcher; not yet deposited in repo | Primary | William R. Horner | **Retrieved and read in full 29 Nov 2026. Earlier number WC75885 was wrong. Do not order.** |
 | — | Land Patent 19B image | BLM GLO / on-site | `index.html` §04 | Primary | OQ-19 upstream open | Imaged on site |
-| — | Moore Cemetery field photos | Daniel Lingar, June 2026 | `index.html` §field-docs | Primary | §05 | GPS cross-verified |
+| — | Moore Cemetery field photos | Daniel Lingar, June 2026 | `index.html` §field-docs | Primary | §05 | Location mapping withdrawn in v21.3; GPS verification pending reconciliation |
 | — | Wash Middleton dossier | Daniel Lingar | `people/wash-middleton/` | Oral + Primary | OQ-14 | Published |
 
 ## Intake rules

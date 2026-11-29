@@ -103,5 +103,5 @@ Heirs indexed in Webster County MO in 1865; Mary Ann filed widow pension from **
 
 - Patent 19B: `index.html` §04
 - Permelia person card: sold farm per oral history
-- WC75885 pension: Mary Ann Newton County filing July 1865
+- WC73803 pension (was WC75885, wrong): Mary Ann Newton County filing July 1865; declaration July 31, 1865, received Aug 17, 1865
 - GLO field notes OQ-22: Sec. 19–22 terrain; G. Homers field 1844
