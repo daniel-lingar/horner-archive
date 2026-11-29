@@ -21,8 +21,8 @@
       "kind": "Government record image",
       "date": "1 April 1857",
       "provenance": "Existing repository image; original BLM/GLO accession and download provenance need completion.",
-      "supports": "Spencer Horner as assignee of Co-cha-tubbee, representative of Canne Chubbee, deceased; Choctaw Certificate No. 19B; total 160 acres in sections 19, 20, and 22, T12N R24W. First tract reads SE 1/4 NE 1/4 of section 19.",
-      "limits": "The patent does not prove Horner’s Indigenous ancestry, the deceased person’s age, the transfer price, or a modern home-site location. First tract corrected from NE 1/4 SE 1/4. The crowded third tract is disputed by a later reader and awaits independent catalog/image comparison; it is not assessed in the lesson. Certificate No. 19B is visible; a catalog accession/patent number is not independently verified.",
+      "supports": "Spencer Horner as assignee of Co-cha-tubbee, representative of Canne Chubbee, deceased; Choctaw Certificate No. 19B; total 160 acres in sections 19, 20, and 22, T12N R24W, as stated on this edition's homepage. CONFLICT UNRESOLVED (29 November 2026): the bibliography gives sections 19 and 22 only. The patent image must be re-read before either list is treated as settled. First tract reads SE 1/4 NE 1/4 of section 19.",
+      "limits": "The patent does not prove Horner's Indigenous ancestry, the deceased person's age, the transfer price, or a modern home-site location. First tract corrected from NE 1/4 SE 1/4. The crowded third tract is disputed by a later reader and awaits independent catalog/image comparison; it is not assessed in the lesson. Certificate No. 19B is visible; a catalog accession/patent number is not independently verified. Section list conflicts with the homepage (19, 20, and 22 vs. 19 and 22) — unresolved.",
       "rights": "Underlying federal land patent; retain source identification when reproducing.",
       "sha256": "d4d27d45ad62534d955354049bf54e33f447af7d3e825d5afa736688cc1a7d53"
     },
@@ -33,8 +33,8 @@
       "kind": "Memorial photograph",
       "date": "Marker gives death 10 August 1864; photograph date unknown",
       "provenance": "Existing repository screenshot of a marker. Photographer, capture date, marker installation date, and reproduction permission have not been established.",
-      "supports": "The visible inscription attributes the killing to parties known to his family and gives William’s death date as 10 August 1864.",
-      "limits": "A memorial is evidence of commemoration. It does not name the killers, establish 2 August as the attack date, prove the date it was installed, or establish whether authorities investigated.",
+      "supports": "The visible inscription attributes the killing to parties known to his family and gives William's death date as 10 August 1864. Read from the Ancestry screenshot, 29 November 2026: 'Wm R. HORNER / BORN Aug 1, 1834 / Killed Aug 10, 1864'; epitaph begins 'His toil and his work is done, and he is fully blest,'. 'Killed Aug 10' ties the killing to August 10. Birth Aug 1, 1834 makes him 30 at death.",
+      "limits": "A memorial is evidence of commemoration. It does not name the killers, establish 2 August as the attack date, prove the date it was installed, or establish whether authorities investigated. Two lines below the death date are illegible in the Ancestry screenshot; do not quote them.",
       "rights": "Photograph rights unresolved. Link for study; obtain permission or a new authorized photograph before exhibition or classroom image republication.",
       "sha256": "463325a465e74658cc7bb1c02b1efaee69ad5e971649e6ab55ed86a6e3ac393f"
     },
@@ -80,9 +80,9 @@
       "path": "sources/reviewed/research-register.md",
       "kind": "Repository summaries; originals incomplete",
       "date": "Research status 19 October 2026",
-      "provenance": "Earlier archive summaries cited a quotation ('reported killed by guerillas 10 August, 1864, Johnson Co., Arkansas') attributed to a William Riley CMSR card and to a 'Muster roll, August 8, 1865'; the card/roll has not been produced and the 'Reviewed (Fold3)'/tier-Primary designations are withdrawn (F1). The 1867 AG roster (S08) now independently verifies the substance of the service/death claim. WC75885, application 1,143,763, and the Hiram Boen CMSR material remain unretrieved leads.",
+      "provenance": "Earlier archive summaries cited a quotation ('reported killed by guerillas 10 August, 1864, Johnson Co., Arkansas') attributed to a William Riley CMSR card and to a 'Muster roll, August 8, 1865'; the card/roll has not been produced and the 'Reviewed (Fold3)'/tier-Primary designations are withdrawn (F1). The 1867 AG roster (S08) now independently verifies the substance of the service/death claim. William's widow's pension file is WC73803 (not WC75885, as the register previously gave); it was retrieved and read in full, 29 November 2026 — see S09. Application 1,143,763 and the Hiram Boen CMSR material remain unretrieved leads.",
       "supports": "Identifies records to retrieve and compare; no new authentication of their quoted contents.",
-      "limits": "WC75885 concerns William Riley’s widow; it is not John Turner’s rejected application. Sturges authorship/date/context/independence remain open. AWOL status does not locate Hiram Boen or implicate him in killings.",
+      "limits": "WC73803 concerns William Riley's widow; it is not John Turner's rejected application. Sturges authorship/date/context/independence remain open. AWOL status does not locate Hiram Boen or implicate him in killings.",
       "rights": "Request repository copies and record-level citations before facsimile publication.",
       "sha256": "ff13f3f051e55448cf1fc20b8378fadb6fbdb75e7737e87cc98997169939a0f6"
     },
@@ -94,9 +94,21 @@
       "date": "Published 1867; covers service to November 1, 1866",
       "provenance": "Report of the Adjutant General of Arkansas, for the Period of the Late Rebellion, and to November 1, 1866 (Government Printing Office, 1867), Internet Archive item reportadjutantg01offigoog (287 scan leaves). Visually inspected 19 October 2026: 2nd Arkansas Infantry roster, printed pp. 205–231 (PDF page N = printed page N-9); 1st Arkansas Infantry roster, pp. 169–204 (no Horner of any name); 4th Arkansas Infantry partial roster (men 'not consolidated'), pp. 233–234. The item's OCR contains zero 'Horner' hits — tables were read from page images, not OCR.",
       "supports": "Company K, 2nd Arkansas Infantry (U.S.), printed p. 230–231: Horner, Lewis C. (enl. Feb. 15, 1864, mus. Mar. 8, 1864, mustered out with regiment); Horner, Andrew (enl. Mar. 29, 1864, mus. June 27, 1864, 'Died of measles at Lewisburg, Arkansas, July 31, 1864'); Horner, William R. (enl. Dec. 6, 1863, mus. Feb. 19, 1864, 'Killed by guerillas in Johnson county, Arkansas, August 10, 1864'); Horner, Pleasant (enl. Mar. 29, 1864, mus. June 27, 1864, 'Died of fever at Lewisburg, Arkansas, August 4, 1864'). No John Turner Horner in the 2nd (complete), 1st (complete, officers checked), or 4th (partial) rosters. 4th Infantry, Co. A, Deserted, p. 234: Horner, Andrew ('Deserted at Van Buren, Arkansas, June 8, 1864'; enl. Jan. 12, 1864, mus. Feb. 29, 1864); Horner, Pleasant ('Deserted at Clarksville, Arkansas, May 5, 1864'; enl. April 27, 1864, never mustered).",
-      "limits": "The roster gives no ages, birthplaces, or physical descriptions — the 2nd-vs-4th Andrew/Pleasant identity question cannot be resolved from it (CMSR jackets required). The 2nd's Andrew prints no middle initial. William's duty/absence status at death is not stated. The 4th roster is explicitly partial (Company A only, no officer listings). Cavalry rosters (pp. 10–168) were not inspected.",
+      "limits": "The roster gives no ages, birthplaces, or physical descriptions — the 2nd-vs-4th Andrew/Pleasant identity question cannot be resolved from it (CMSR jackets required). The 2nd's Andrew prints no middle initial. The roster itself does not state William's duty/absence status at death; that is now stated in WC73803 (S09), which also records the AWOL/deserted roll entries. The 4th roster is explicitly partial (Company A only, no officer listings). Cavalry rosters (pp. 10-168) were not inspected.",
       "rights": "Public-domain government publication; Internet Archive scan.",
       "sha256": "not-applicable — remote scan, no local copy held"
+    },
+    {
+      "id": "S09",
+      "title": "William R. Horner widow's pension file WC73803",
+      "path": "Fold3 file 270865703 (remote; no local copy held in the repository)",
+      "kind": "Government pension file (widow's claim), 59 pages",
+      "date": "1865-1901 papers; admitted May 14, 1866",
+      "provenance": "US Civil War Widows' Pensions, 1861-1910; Arkansas, Infantry, Regiment 2, Company K; Application Number WC73803; Certificate Number 73803; veteran Horner, William R.; pensioner Horner, Mary Ann Boen, widow. NARA Record Group 15, Catalog ID 300020, partner FamilySearch. Full 59-page file read and transcribed by the researcher, 29 November 2026, from the Fold3 PDF supplied by the researcher. The register's earlier number WC75885 was wrong for this file.",
+      "supports": "Service: Pvt, Co. K, 2nd Ark. Inf. (US), Capt. John Boyle, Col. Marshall L. Stephenson; enrolled Clarksville Dec 6, 1863, mustered Fort Smith Feb 19, 1864. Duty status: brief (p. 2) says affidavits of James Bine, William Boen, John G. Lewis and Hiram Boen show he 'was in the line of duty at the time he was killed'; Byra/Boen affidavit (pp. 41-42) puts him on a scout under Lieut. Middleton on Mulberry Creek, ordered to Spencer Horner's residence for commissary supplies. Widow Mary Ann Boen Horner; marriage by Turner Casey, Baptist minister; children Zilpah J., John R., Permelia V., William McV. (b. Dec 28, 1863; died 1866). Pension $8/month from Aug 10, 1864, admitted May 14, 1866, certificate dated May 23, 1866. Mary Ann remarried Thomas J. Brown Sept 13, 1868; minors' claim No. 166,941, minors' certificate No. 235,049 (also written 125,049 on reissue jackets).",
+      "limits": "Death date conflicts inside the file: most documents say Aug 10, 1864; Lewis/Boen affidavit (p. 11) says 'on or about the 15th day of August'; Byra/Boen affidavit (pp. 41-42) says shot Aug 10, survived nine days, died in the woods. Marriage date conflicts: Aug 13, 1859 (brief, p. 2); July 13, 1859 (declaration, p. 3); July 13, 1853 (certificate copies, pp. 8, 10). Children's birth dates conflict across papers. Handwriting readings marked uncertain in the transcription include 'James Byra' vs 'James Bine' and 'Capt. Patten'. AG report Dec 1, 1868 (p. 31) quotes rolls 'Absent without leave since June 20' 1864 and 'Deserted Sept 28' 1864; Jan 16, 1869 note (p. 30) says the desertion charge 'must to be removed by Evidence filed with A.G.' — the file does not record whether it was ever removed. Do not claim removal.",
+      "rights": "Public-domain government record; Fold3 scan supplied by the researcher. Obtain a repository copy and record-level citation before facsimile publication.",
+      "sha256": "not-applicable — remote Fold3 file, no local copy held in the repository"
     }
   ]
 }
