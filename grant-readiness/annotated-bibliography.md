@@ -22,9 +22,9 @@ Extracted without alteration from page 1 of the owner-supplied Google Doc export
 
 Existing repository image; original BLM/GLO accession and download provenance need completion.
 
-**Use:** Spencer Horner as assignee of Co-cha-tubbee, representative of Canne Chubbee, deceased; Choctaw Certificate No. 19B; total 160 acres in sections 19 and 22, T12N R24W. First tract reads SE 1/4 NE 1/4 of section 19. CONFLICT UNRESOLVED (29 November 2026): the reader homepage gives sections 19, 20, and 22. The patent image must be re-read before either list is treated as settled.
+**Use:** Spencer Horner as assignee of Co-cha-tubbee, representative of Canne Chubbee, deceased; Choctaw Certificate No. 19B; total 160 acres, T12N R24W, in four 40-acre tracts as read from the patent image (two independent reads, 26 November and 3 December 2026): SE 1/4 NE 1/4 of section 19; NW 1/4 SE 1/4 of section 19; SW 1/4 NW 1/4 of section 20; SE 1/4 NW 1/4 of section 22. This settles the section conflict flagged 29 November 2026 (C47); the bibliography and homepage now agree on sections 19, 20, and 22.
 
-**Limits:** The patent does not prove Horner’s Indigenous ancestry, the deceased person’s age, the transfer price, or a modern home-site location. First tract corrected from NE 1/4 SE 1/4. The crowded third tract is disputed by a later reader and awaits independent catalog/image comparison; it is not assessed in the lesson. Certificate No. 19B is visible; a catalog accession/patent number is not independently verified.
+**Limits:** The patent does not prove Horner’s Indigenous ancestry, the deceased person’s age, the transfer price, or a modern home-site location. First tract corrected from NE 1/4 SE 1/4. The crowded third tract (SW 1/4 NW 1/4 of section 20) was confirmed by a second independent read of the patent image, 3 December 2026, and is now listed. Certificate No. 19B is visible; a catalog accession/patent number is not independently verified.
 
 **Rights:** Underlying federal land patent; retain source identification when reproducing.
 

@@ -72,7 +72,7 @@ The Choctaw names and treaty connection belong in the land's history. The Chocta
 
 ## Reading aid and limits
 
-The record describes a total of **160 acres** in **sections 19 and 22, Township 12 North, Range 24 West**, associated with the Fayetteville Land Office. The date clause reads **1 April 1857**. The first tract reads **South East quarter of the North East quarter**, section 19. A complete independent reading of all four tracts, particularly the crowded third tract, remains pending. Students are not assessed on disputed aliquot readings.
+The record describes a total of **160 acres**, Township 12 North, Range 24 West, associated with the Fayetteville Land Office, in four 40-acre tracts as read from the patent image (two independent reads, 26 November and 3 December 2026): **South East quarter of the North East quarter**, section 19; **North West quarter of the South East quarter**, section 19; **South West quarter of the North West quarter**, section 20; **South East quarter of the North West quarter**, section 22. The date clause reads **1 April 1857**.
 
 The patent identifies Spencer as an assignee; it does **not** establish his Indigenous ancestry, the price of the assignment or a modern house site. The people named in a claim transaction need not be relatives. To learn a transaction's consideration, a historian could seek the original assignment or a related deed.
 
