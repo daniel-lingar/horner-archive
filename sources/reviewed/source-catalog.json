@@ -109,6 +109,30 @@
       "limits": "Death date conflicts inside the file: most documents say Aug 10, 1864; Lewis/Boen affidavit (p. 11) says 'on or about the 15th day of August'; Byra/Boen affidavit (pp. 41-42) says shot Aug 10, survived nine days, died in the woods. Marriage date conflicts: Aug 13, 1859 (brief, p. 2); July 13, 1859 (declaration, p. 3); July 13, 1853 (certificate copies, pp. 8, 10). Children's birth dates conflict across papers. Handwriting readings marked uncertain in the transcription include 'James Byra' vs 'James Bine' and 'Capt. Patten'. AG report Dec 1, 1868 (p. 31) quotes rolls 'Absent without leave since June 20' 1864 and 'Deserted Sept 28' 1864; Jan 16, 1869 note (p. 30) says the desertion charge 'must to be removed by Evidence filed with A.G.' — the file does not record whether it was ever removed. Do not claim removal.",
       "rights": "Public-domain government record; Fold3 scan supplied by the researcher. Obtain a repository copy and record-level citation before facsimile publication.",
       "sha256": "not-applicable — remote Fold3 file, no local copy held in the repository"
+    },
+    {
+      "id": "S10",
+      "title": "William R. Horner minors' pension file WC125049 (partial)",
+      "path": "Fold3 file 308971239 (remote; no local copy held in the repository)",
+      "kind": "Government pension file (minors' claim), 4 pages as supplied",
+      "date": "Papers to 1903; consolidation admitted Feb 25, 1903",
+      "provenance": "US Civil War Widows' Pensions, 1861-1910; Arkansas, Infantry, Regiment 2, Company K; Application Number WC125049; veteran Horner, William R. NARA Record Group 15, Catalog ID 300020, partner FamilySearch. Four pages as supplied by the researcher, read 5 December 2026: a Fold3 digitization index form (not part of the original file), the consolidation slip, and a ledger page. The file is indexed under the minors' certificate reissue-jacket number 125,049; WC73803 (S09) gives the minors' certificate as 235,049.",
+      "supports": "General Index to Pension Files card (T288) for Horner, William R.: Widow Application No. 106,070, Certificate No. 73,803, filed Aug 17, 1865; Minor Application No. 166,941, Certificate No. 125,049. Consolidation slip: minors' Cert. 125,049 consolidated with widow's Cert. 73,803 under the Act of March 3, 1901, admitted Feb 25, 1903 (Little Rock agency). Ledger page names the three surviving minors: Zilpha J., Jno. R., Parmelia.",
+      "limits": "Only 2 original pages seen; the full minors' file is unread and may hold the children's birth dates, guardianship papers, and remarriage evidence. The figures after the children's names and the 'com 68.9.14' line are not interpreted here. Do not present 125,049 as the original certificate number (see S09: 235,049). The Fold3 memorial page's birth year 1835 conflicts with the marker's Aug 1, 1834 (C46/S03) and is not settled.",
+      "rights": "Public-domain government record; Fold3 scan supplied by the researcher. Obtain a repository copy and record-level citation before facsimile publication.",
+      "sha256": "not-applicable — remote Fold3 file, no local copy held in the repository"
+    },
+    {
+      "id": "S11",
+      "title": "J. T. Horner Confederate compiled service record — Co. I, 10th Arkansas Militia (pay roll card)",
+      "path": "NARA M317, Confederate compiled service records (remote; images supplied by the researcher, no local copy held in the repository)",
+      "kind": "Compiled service record jacket + pay roll card (copy)",
+      "date": "Pay roll dated Aug 12, 1862; service Feb 22–Mar 19, 1862",
+      "provenance": "Horner, J. T., Co. I, 10 Arkansas Militia (Confederate). Jacket: 1 Lieutenant in/out; one card only; 0 medical cards; 0 personal papers. Pay roll card: '1st Lt, Co. I, 10 Reg't Arkansas Militia, Provisional Army of Arkansas'; 'Appears on a copy of a Pay Roll of the organization named above, for [Dated] Aug. 12, 1862'; period of service Feb 22–Mar 19, 1862; endorsed 'Compared with original paper No. 3314, filed at Executive Office, Little Rock, Ark.' Images read from the researcher's downloads, 5 December 2026.",
+      "supports": "Dr. John Turner Horner's rank (1st Lieutenant) and service period (Feb 22–Mar 19, 1862) in Co. I, 10th Arkansas Militia, from a primary record. Answers errata F2 in substance (no muster roll was produced; this is a pay roll copy).",
+      "limits": "The card is a copy of a pay roll, not a muster roll. It does not name Clarksville or Capt. Christopher C. Casey. The jacket holds one card only — no muster roll exists in this file. Kinship to Spencer/William R. Horner is not stated on either card.",
+      "rights": "Public-domain government record; images supplied by the researcher. Obtain a repository copy and record-level citation before facsimile publication.",
+      "sha256": "not-applicable — remote record, no local copy held in the repository"
     }
   ]
 }
